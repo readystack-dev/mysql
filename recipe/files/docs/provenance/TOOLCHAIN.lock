@@ -14,6 +14,11 @@
       "min_version": "2.39-0ubuntu8.12",
       "package": "libc6",
       "reason": "CVE-2026-18374, CVE-2026-84243, CVE-2026-8674, CVE-2026-86805 \u2026: libc6 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+    },
+    {
+      "min_version": "74.2-1ubuntu3.2",
+      "package": "libicu74",
+      "reason": "USN-9210-1: libicu74 74.2-1ubuntu3.1 -> 74.2-1ubuntu3.2"
     }
   ],
   "binaries_from_source": [
@@ -39,7 +44,7 @@
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1141,
+  "chain_id": 1334,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -149,9 +154,9 @@
     "install_prefix": "/usr/local/mysql",
     "ref": "mysql-9.7.4",
     "repo": "https://github.com/mysql/mysql-server",
-    "source_date_epoch": 1795161132,
+    "source_date_epoch": 1796178206,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 9.7.4-CE-ubuntu24.04-r6 was cut (2026-11-20T07:52:12Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 780b506e8296, dated 2026-10-20T19:19:21Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 9.7.4-CE-ubuntu24.04-r7 was cut (2026-12-02T02:23:26Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 780b506e8296, dated 2026-10-20T19:19:21Z (source.commit_epoch).",
     "vendored_deps": true
   },
   "version": "9.7.4"
