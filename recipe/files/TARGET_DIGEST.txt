@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:eaa366e01b4707630dc31cf136c98d6cb8f920c1b6ad2e57c58140fea7fe2b89
-config_digest=sha256:8b2efc4abcee8c614e9840011378f909d4efec47c1ff525d7f4b241ddd1d3c21
-tag=readystack/mysql:9.7.4-CE-ubuntu24.04-r7
+image_manifest_digest=sha256:ef466bc1bd80e48ec52c6c390d4c01c48f4ba56e47d2e4825759eea7d71490db
+config_digest=sha256:cb77b1e51b38c21ce1f2a6471fd1ac8e680ea8dc34c422f665822eafc8201ab2
+tag=readystack/mysql:9.7.4-CE-ubuntu24.04-r8
 probe_port=3306
 probe_path=/
 probe_timeout=180

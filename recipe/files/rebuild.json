@@ -6,9 +6,9 @@
       "ref": "golang:1.27.3-bookworm@sha256:972b4110ba0f47539a975c31e52c64765e1ff19f2d74469ae4a595c6676e80a5"
     },
     {
-      "digest": "sha256:9a04f13b3f80ef056361e30868593b1cfd2279fe19e4081cb93a90bf56819d6a",
-      "layout": "bases/ubuntu_24.04_9c7f200c07e3.oci",
-      "ref": "ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
+      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
     }
   ],
   "engine": {
@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796178206,
-    "tree_hash": "sha256:8cc28384420d0a10687c3b04de458a3993865bf3b6af4bf6863b7553571f12f7"
+    "source_date_epoch": 1796201412,
+    "tree_hash": "sha256:796211fa257a27ae6bb03b35a88da7737348f885a4e7bda7d1055b1c678b7a1a"
   },
   "probe": {
     "exec": "mysqladmin --protocol=tcp --host=127.0.0.1 --port=3306 --connect-timeout=5 --silent ping",
@@ -34,8 +34,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:8b2efc4abcee8c614e9840011378f909d4efec47c1ff525d7f4b241ddd1d3c21",
-    "image_manifest_digest": "sha256:eaa366e01b4707630dc31cf136c98d6cb8f920c1b6ad2e57c58140fea7fe2b89",
-    "name": "docker.io/readystack/mysql:9.7.4-CE-ubuntu24.04-r7"
+    "config_digest": "sha256:cb77b1e51b38c21ce1f2a6471fd1ac8e680ea8dc34c422f665822eafc8201ab2",
+    "image_manifest_digest": "sha256:ef466bc1bd80e48ec52c6c390d4c01c48f4ba56e47d2e4825759eea7d71490db",
+    "name": "docker.io/readystack/mysql:9.7.4-CE-ubuntu24.04-r8"
   }
 }
