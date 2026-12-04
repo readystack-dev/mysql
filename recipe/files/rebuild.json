@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796201412,
-    "tree_hash": "sha256:796211fa257a27ae6bb03b35a88da7737348f885a4e7bda7d1055b1c678b7a1a"
+    "source_date_epoch": 1796332963,
+    "tree_hash": "sha256:ab10165cef5e8d34b2f59a0a0d30b85450d367163f18f9aec4973336c84a713a"
   },
   "probe": {
     "exec": "mysqladmin --protocol=tcp --host=127.0.0.1 --port=3306 --connect-timeout=5 --silent ping",
@@ -34,8 +34,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:cb77b1e51b38c21ce1f2a6471fd1ac8e680ea8dc34c422f665822eafc8201ab2",
-    "image_manifest_digest": "sha256:ef466bc1bd80e48ec52c6c390d4c01c48f4ba56e47d2e4825759eea7d71490db",
-    "name": "docker.io/readystack/mysql:9.7.4-CE-ubuntu24.04-r8"
+    "config_digest": "sha256:2d849ebff9856c9a8c39144cdcfc0fca74608217e76763c9ac74239de5b5cd7d",
+    "image_manifest_digest": "sha256:83a0ed0a1101dd8dd137b3d0ca0eeb6786f72fa553e17ea0a3dab1fa1d330f49",
+    "name": "docker.io/readystack/mysql:9.7.4-CE-ubuntu24.04-r9"
   }
 }

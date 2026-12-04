@@ -6,13 +6,13 @@
 
 # MySQL: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/mysql:9.7.4-CE-ubuntu24.04-r8`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/mysql:9.7.4-CE-ubuntu24.04-r9`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [9.7.4-CE-ubuntu24.04-r8](https://github.com/readystack-dev/mysql/releases/tag/9.7.4-CE-ubuntu24.04-r8)
-- Image: [`docker.io/readystack/mysql:9.7.4-CE-ubuntu24.04-r8`](https://hub.docker.com/r/readystack/mysql/tags), manifest digest `sha256:ef466bc1bd80e48ec52c6c390d4c01c48f4ba56e47d2e4825759eea7d71490db`
+- Release: [9.7.4-CE-ubuntu24.04-r9](https://github.com/readystack-dev/mysql/releases/tag/9.7.4-CE-ubuntu24.04-r9)
+- Image: [`docker.io/readystack/mysql:9.7.4-CE-ubuntu24.04-r9`](https://hub.docker.com/r/readystack/mysql/tags), manifest digest `sha256:83a0ed0a1101dd8dd137b3d0ca0eeb6786f72fa553e17ea0a3dab1fa1d330f49`
 - Product page: https://readystack.dev/products/mysql
 - Source and build recipe: https://readystack.dev/products/mysql/recipe
-- Build trail: https://readystack.dev/products/mysql/trail/9.7.4-CE-ubuntu24.04-r8
+- Build trail: https://readystack.dev/products/mysql/trail/9.7.4-CE-ubuntu24.04-r9
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=mysql
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/mysql/mysql-serv
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-02 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-04 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 21 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`mysql`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-04; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/mysql.
@@ -45,7 +45,7 @@ MySQL is distributed under its upstream licence (GPL-2.0-only); the kit contains
 
 ## Download
 
-From the [9.7.4-CE-ubuntu24.04-r8 release](https://github.com/readystack-dev/mysql/releases/tag/9.7.4-CE-ubuntu24.04-r8): `ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r8.tar.gz` (1.4 GB), SHA-256 `b5df76e1b5e708f6914db4b145989601f26ab62ce13cbd3494032b827baaf388`.
+From the [9.7.4-CE-ubuntu24.04-r9 release](https://github.com/readystack-dev/mysql/releases/tag/9.7.4-CE-ubuntu24.04-r9): `ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r9.tar.gz` (1.4 GB), SHA-256 `8526719bec57f0c779dedec9c3fcf7ac5d4201368692da340d742313c5a1ba0d`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r8.rebuild.json.sigstore ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r8.rebuild.json
+  --bundle ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r9.rebuild.json.sigstore ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r9.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r8.tar.gz
-cd 9.7.4-CE-ubuntu24.04-r8
+tar -xpzf ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r9.tar.gz
+cd 9.7.4-CE-ubuntu24.04-r9
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r8.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r9.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
