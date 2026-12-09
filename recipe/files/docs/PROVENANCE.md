@@ -1,4 +1,4 @@
-# Provenance — MySQL (`9.7.4-CE-ubuntu24.04-r9`)
+# Provenance — MySQL (`9.7.4-CE-ubuntu24.04-r10`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-c`; base image `scratch + a chiselled Ubuntu 24.04 runtime (vendored/chisel/slices.txt, packages.tsv)`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1796332963` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796764974` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/mysql:9.7.4-CE-ubuntu24.04-r9` — index digest `sha256:1e5dd83764e7a9adfc0eb867d2fc3b57bff834ed5188fcc68b03cf1e2ee86dbf` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:83a0ed0a1101dd8dd137b3d0ca0eeb6786f72fa553e17ea0a3dab1fa1d330f49` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/mysql:9.7.4-CE-ubuntu24.04-r10` — index digest `sha256:33f63d60e269d4dd6f6905daa9364a84bb20aa8972fdbf7d039050d994bde35b` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:2e622e1a7a959c5916b26c02f7f00021f943a53928097e5199c0722e6bccea87` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/mysql:9.7.4-CE-ubuntu24.04-r9`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/mysql:9.7.4-CE-ubuntu24.04-r10`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r9.trail.json`, published beside this archive and signed with the release key (`ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r9.trail.json.sigstore`), and readable at https://readystack.dev/products/mysql/trail/9.7.4-CE-ubuntu24.04-r9.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r10.trail.json`, published beside this archive and signed with the release key (`ReadyStack-mysql-9.7.4-CE-ubuntu24.04-r10.trail.json.sigstore`), and readable at https://readystack.dev/products/mysql/trail/9.7.4-CE-ubuntu24.04-r10.
 

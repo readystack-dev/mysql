@@ -1,7 +1,7 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "mysql",
-  "image": "readystack/mysql:9.7.4-CE-ubuntu24.04-r9",
+  "image": "readystack/mysql:9.7.4-CE-ubuntu24.04-r10",
   "build_method": "source-rebuild-c",
   "source": {
     "repo": "https://github.com/mysql/mysql-server",
@@ -37,8 +37,8 @@
     "vendored_deps": true,
     "_note": "BUILD_CONFIG=mysql_release is upstream's release profile (cmake/build_configurations/mysql_release.cmake): it turns on REPRODUCIBLE_BUILD for release build types and requires libaio. COMPILATION_COMMENT is set so @@version_comment names this build instead of Oracle's own 'MySQL Community Server - GPL' string. WITH_TIRPC=bundled still needs rpcgen (rpcsvc-proto). libaio-dev: InnoDB native AIO (mysql_release refuses to configure without it). The Test install component (test plugins and components, mysqltest) is installed into a scratch prefix only to learn its file list, which is then removed from /usr/local/mysql. INSTALL_MYSQLTESTDIR= keeps the 740 MB mysql-test tree out of the image.",
     "commit": "780b506e8296a61f2a7067bf2087d32c78e0bb76",
-    "source_date_epoch": 1796332963,
-    "source_date_epoch_provenance": "the time release 9.7.4-CE-ubuntu24.04-r9 was cut (2026-12-03T21:22:43Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 780b506e8296, dated 2026-10-20T19:19:21Z (source.commit_epoch).",
+    "source_date_epoch": 1796764974,
+    "source_date_epoch_provenance": "the time release 9.7.4-CE-ubuntu24.04-r10 was cut (2026-12-08T21:22:54Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 780b506e8296, dated 2026-10-20T19:19:21Z (source.commit_epoch).",
     "source_date_epoch_basis": "release-cut",
     "commit_epoch": 1792523961
   },
